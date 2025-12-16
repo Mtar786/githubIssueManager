@@ -1,0 +1,16 @@
+# Byte‑compiled / cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# dotenv and secrets
+.env
+
+# Editor folders
+.vscode/
+.idea/
+
+# Logs and reports
+*.log
