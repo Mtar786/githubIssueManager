@@ -1,5 +1,6 @@
 # GitHub Issue Manager
 
+
 The **GitHub Issue Manager** is a command‑line agent that helps maintainers triage and manage incoming issues.  Given a repository, it fetches open issues, classifies each one by priority, assigns the issue to a designated team member, labels the issue accordingly, and leaves a short comment suggesting next steps.  The agent relies on the GitHub REST API and a simple set of heuristics to determine priority; it can also use an OpenAI model to suggest more personalised fixes if an API key is provided.
 
 ## Features
